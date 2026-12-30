@@ -5,3 +5,4 @@ data/iv_selection.csv
 data/model_results.csv
 data/scorecard.csv
 report/build/
+__pycache__/
